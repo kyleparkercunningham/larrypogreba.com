@@ -14,10 +14,10 @@ eyebrow = "Available now"
 [[extra.items]]
 name = "Damascus knife with leather sheath"
 price = "$300"
-details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Two-tone figured wood handle with a lanyard hole", "Hand-stitched leather sheath with a metal belt clip"]
+details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Rosewood burl handle with a lanyard hole", "Hand-stitched leather sheath with a metal belt clip"]
 images = [
   { src = "_originals/workshop/sale-knife-1-1.jpg", alt = "Damascus knife beside its brown leather sheath, on slabs of burl" },
-  { src = "_originals/workshop/sale-knife-1-2.jpg", alt = "The knife in its sheath, the pale and dark wood handle showing" },
+  { src = "_originals/workshop/sale-knife-1-2.jpg", alt = "The knife in its sheath, its rosewood burl handle showing" },
   { src = "_originals/workshop/sale-knife-1-3.jpg", alt = "Close view of the Damascus pattern and the striped mokume guard" },
   { src = "_originals/workshop/sale-knife-1-4.jpg", alt = "Back of the leather sheath with its metal belt clip" },
   { src = "_originals/workshop/sale-knife-1-5.jpg", alt = "The knife seen edge-on, showing the tang between the handle scales" },
