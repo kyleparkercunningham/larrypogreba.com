@@ -7,7 +7,7 @@ template = "for-sale.html"
 eyebrow = "Available now"
 top_image = { src = "_originals/workshop/sale-knives-group.jpg", alt = "Four of Larry's knives side by side in their leather sheaths" }
 
-# The sheath knives are all $300 (Kyle, 2026-12-28).
+# The sheath knives are all $300, and so is the fork and knife set (Kyle, 2026-12-28).
 # One [[extra.items]] block per thing for sale; a landscape first image is shown large.
 #   price   optional, e.g. "$400"; left out, the page says "Call for price"
 #   sold    optional, true: keeps the listing, marks it sold, hides the call button
@@ -67,6 +67,7 @@ images = [
 
 [[extra.items]]
 name = "Fork and knife set with sycamore handles"
+price = "$300"
 details = ["Damascus knife, steel made by Larry", "Mokume fork, also made by Larry", "Sycamore handles", "The two fit together, each handle covering the other's blade or tines"]
 images = [
   { src = "_originals/workshop/sale-set-1-1.jpg", alt = "Three-tined mokume fork above a Damascus knife, both with round, speckled sycamore handles" },
