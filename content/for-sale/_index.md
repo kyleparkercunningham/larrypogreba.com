@@ -49,11 +49,11 @@ images = [
 ]
 
 [[extra.items]]
-name = "Damascus knife with two-clip sheath"
+name = "Damascus knife with mesquite handle"
 price = "$300"
-details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Figured wood handle with a lanyard hole", "Hand-stitched leather sheath with two metal belt clips"]
+details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Mesquite handle with a lanyard hole", "Hand-stitched leather sheath with two metal belt clips"]
 images = [
-  { src = "_originals/workshop/sale-knife-4-1.jpg", alt = "Damascus knife with a figured red-brown handle beside its leather sheath" },
+  { src = "_originals/workshop/sale-knife-4-1.jpg", alt = "Damascus knife with a mesquite handle beside its leather sheath" },
   { src = "_originals/workshop/sale-knife-4-2.jpg", alt = "The knife beside the back of its sheath, showing two metal belt clips" },
   { src = "_originals/workshop/sale-knife-4-3.jpg", alt = "Close view of the blade, light and dark layers meeting in a wavy line" },
   { src = "_originals/workshop/sale-knife-4-4.jpg", alt = "The other side of the blade, with the mokume guard" },
