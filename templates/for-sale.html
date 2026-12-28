@@ -17,7 +17,7 @@
       {% for i in item.images %}
       {%- set img = resize_image(path=i.src, width=1000, op="fit_width", format="jpg", quality=80) -%}
       {%- set big = resize_image(path=i.src, width=1800, op="fit_width", format="jpg", quality=82) -%}
-      <a href="{{ big.url }}" class="gallery-link" target="_blank" rel="noopener">
+      <a href="{{ big.url }}" class="gallery-link{% if loop.first and img.width > img.height %} lead{% endif %}" target="_blank" rel="noopener">
         <img src="{{ img.url }}" alt="{{ i.alt }}" width="{{ img.width }}" height="{{ img.height }}"{% if not loop.first %} loading="lazy"{% endif %} decoding="async" />
       </a>
       {% endfor %}

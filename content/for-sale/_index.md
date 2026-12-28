@@ -7,7 +7,7 @@ template = "for-sale.html"
 eyebrow = "Available now"
 
 # The sheath knives are all $300 (Kyle, 2026-12-28).
-# One [[extra.items]] block per thing for sale; its first image is the large one.
+# One [[extra.items]] block per thing for sale; a landscape first image is shown large.
 #   price   optional, e.g. "$400"; left out, the page says "Call for price"
 #   sold    optional, true: keeps the listing, marks it sold, hides the call button
 
@@ -33,5 +33,18 @@ images = [
   { src = "_originals/workshop/sale-knife-2-3.jpg", alt = "The other side of the blade, close up" },
   { src = "_originals/workshop/sale-knife-2-4.jpg", alt = "The knife and the front of its sheath, side by side" },
   { src = "_originals/workshop/sale-knife-2-5.jpg", alt = "The knife beside the back of its sheath, showing the belt loop" },
+]
+
+[[extra.items]]
+name = "Damascus knife with ironwood handle"
+price = "$300"
+details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Ironwood handle with a lanyard hole", "Hand-stitched rough-out leather sheath with a belt loop"]
+images = [
+  { src = "_originals/workshop/sale-knife-3-1.jpg", alt = "Damascus knife with a dark ironwood handle beside its rough leather sheath" },
+  { src = "_originals/workshop/sale-knife-3-2.jpg", alt = "The knife beside the back of its sheath, showing the belt loop" },
+  { src = "_originals/workshop/sale-knife-3-3.jpg", alt = "Close view of the blade, light and dark layers meeting in a wavy line" },
+  { src = "_originals/workshop/sale-knife-3-4.jpg", alt = "The other side of the blade, with the mokume guard" },
+  { src = "_originals/workshop/sale-knife-3-5.jpg", alt = "Close view of the wood-grain pattern in the mokume guard" },
+  { src = "_originals/workshop/sale-knife-3-6.jpg", alt = "The ironwood handle, showing its pins, lanyard hole and tang" },
 ]
 +++

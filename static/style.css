@@ -179,7 +179,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
 .sale-item { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 24px 44px; align-items: start; padding-block: 28px; }
 .sale-item + .sale-item { border-top: 1px solid var(--line); }
 .sale-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.sale-photos .gallery-link:first-child { grid-column: 1 / -1; }
+.sale-photos .lead { grid-column: 1 / -1; }
 .sale-info h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 10px; }
 .sale-price { font-size: 1.15rem; font-weight: 600; color: var(--copper-dark); margin: 0 0 14px; }
 .sale-info ul { padding-left: 1.1em; margin: 0 0 24px; color: var(--ink-soft); }
