@@ -6,13 +6,15 @@ template = "for-sale.html"
 [extra]
 eyebrow = "Available now"
 
+# The sheath knives are all $300 (Kyle, 2026-12-28).
 # One [[extra.items]] block per thing for sale; its first image is the large one.
 #   price   optional, e.g. "$400"; left out, the page says "Call for price"
 #   sold    optional, true: keeps the listing, marks it sold, hides the call button
 
 [[extra.items]]
 name = "Damascus knife with leather sheath"
-details = ["Patterned Damascus blade", "Mokume guard", "Two-tone figured wood handle with a lanyard hole", "Hand-stitched leather sheath with a metal belt clip"]
+price = "$300"
+details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Two-tone figured wood handle with a lanyard hole", "Hand-stitched leather sheath with a metal belt clip"]
 images = [
   { src = "_originals/workshop/sale-knife-1-1.jpg", alt = "Damascus knife beside its brown leather sheath, on slabs of burl" },
   { src = "_originals/workshop/sale-knife-1-2.jpg", alt = "The knife in its sheath, the pale and dark wood handle showing" },
