@@ -7,7 +7,7 @@ template = "for-sale.html"
 eyebrow = "Available now"
 top_image = { src = "_originals/workshop/sale-knives-group.jpg", alt = "Four of Larry's knives side by side in their leather sheaths" }
 
-# The sheath knives are all $300 (Kyle, 2026-12-28).
+# The sheath knives are all $300, and so is the fork and knife set (Kyle, 2026-12-28).
 # One [[extra.items]] block per thing for sale; a landscape first image is shown large.
 #   price   optional, e.g. "$400"; left out, the page says "Call for price"
 #   sold    optional, true: keeps the listing, marks it sold, hides the call button
@@ -63,5 +63,16 @@ images = [
   { src = "_originals/workshop/sale-knife-4-5.jpg", alt = "Close view of the feather-like pattern in the mokume guard" },
   { src = "_originals/workshop/sale-knife-4-6.jpg", alt = "The guard and spine from above, with dark marks on the blade near the guard" },
   { src = "_originals/workshop/sale-knife-4-7.jpg", alt = "The knife in its sheath, the mesquite handle showing" },
+]
+
+[[extra.items]]
+name = "Fork and knife set with sycamore handles"
+price = "$300"
+details = ["Damascus knife, steel made by Larry", "Mokume fork, also made by Larry", "Sycamore handles", "The two fit together, each handle covering the other's blade or tines"]
+images = [
+  { src = "_originals/workshop/sale-set-1-1.jpg", alt = "Three-tined mokume fork above a Damascus knife, both with round, speckled sycamore handles" },
+  { src = "_originals/workshop/sale-set-1-2.jpg", alt = "The other side of the fork and knife, with a round brass fitting in the fork's handle" },
+  { src = "_originals/workshop/sale-set-1-3.jpg", alt = "The fork and knife sliding together, end to end" },
+  { src = "_originals/workshop/sale-set-1-4.jpg", alt = "The set closed into one smooth length of sycamore" },
 ]
 +++
