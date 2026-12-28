@@ -174,6 +174,16 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
   letter-spacing: 0.1em; color: var(--copper-dark); margin-top: 8px;
 }
 
+/* ---------- for sale ---------- */
+.sale-list { padding-block: 14px clamp(50px, 8vw, 90px); }
+.sale-item { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 24px 44px; align-items: start; padding-block: 28px; }
+.sale-item + .sale-item { border-top: 1px solid var(--line); }
+.sale-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sale-photos .gallery-link:first-child { grid-column: 1 / -1; }
+.sale-info h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 10px; }
+.sale-price { font-size: 1.15rem; font-weight: 600; color: var(--copper-dark); margin: 0 0 14px; }
+.sale-info ul { padding-left: 1.1em; margin: 0 0 24px; color: var(--ink-soft); }
+
 /* ---------- footer ---------- */
 .site-footer { background: var(--ink); color: #e6d8c4; padding-block: 40px; margin-top: auto; }
 .footer-inner {
@@ -205,6 +215,10 @@ h1, h2, h3, h4 { font-family: var(--font-display); color: var(--ink); line-heigh
   .nav-toggle:checked ~ .nav-toggle-label span::before { top: 0; transform: rotate(45deg); }
   .nav-toggle:checked ~ .nav-toggle-label span::after { top: 0; transform: rotate(-45deg); }
   .site-nav a { padding: 10px 12px; }
+}
+
+@media (max-width: 760px) {
+  .sale-item { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 560px) {

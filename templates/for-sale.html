@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ section.extra.eyebrow }}</p>
+    <h1>{{ section.title }}</h1>
+    <p class="page-intro">{{ section.description }}</p>
+  </div>
+</section>
+
+<div class="wrap sale-list">
+  {% for item in section.extra.items | default(value=[]) %}
+  {%- set sold = item.sold | default(value=false) -%}
+  <article class="sale-item">
+    <div class="sale-photos">
+      {% for i in item.images %}
+      {%- set img = resize_image(path=i.src, width=1000, op="fit_width", format="jpg", quality=80) -%}
+      {%- set big = resize_image(path=i.src, width=1800, op="fit_width", format="jpg", quality=82) -%}
+      <a href="{{ big.url }}" class="gallery-link" target="_blank" rel="noopener">
+        <img src="{{ img.url }}" alt="{{ i.alt }}" width="{{ img.width }}" height="{{ img.height }}"{% if not loop.first %} loading="lazy"{% endif %} decoding="async" />
+      </a>
+      {% endfor %}
+    </div>
+    <div class="sale-info">
+      <h2>{{ item.name }}</h2>
+      <p class="sale-price">{% if sold %}Sold{% else %}{{ item.price | default(value="Call for price") }}{% endif %}</p>
+      <ul>{% for d in item.details %}<li>{{ d }}</li>{% endfor %}</ul>
+      {% if not sold %}
+      <div class="cta-row">
+        <a class="button" href="tel:4062856556">Call Larry: 406.285.6556</a>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+  {% else %}
+  <p>Nothing is listed right now. <a href="{{ get_url(path='/contact/', trailing_slash=true) | safe }}">Get in touch</a> to find out what's on hand.</p>
+  {% endfor %}
+</div>
+{% endblock content %}

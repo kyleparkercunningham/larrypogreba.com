@@ -1,0 +1,23 @@
++++
+title = "For Sale"
+description = "What's on hand right now. To buy something, call Larry at 406.285.6556."
+template = "for-sale.html"
+
+[extra]
+eyebrow = "Available now"
+
+# One [[extra.items]] block per thing for sale; its first image is the large one.
+#   price   optional, e.g. "$400"; left out, the page says "Call for price"
+#   sold    optional, true: keeps the listing, marks it sold, hides the call button
+
+[[extra.items]]
+name = "Damascus knife with leather sheath"
+details = ["Patterned Damascus blade", "Mokume guard", "Two-tone figured wood handle with a lanyard hole", "Hand-stitched leather sheath with a metal belt clip"]
+images = [
+  { src = "_originals/workshop/sale-knife-1-1.jpg", alt = "Damascus knife beside its brown leather sheath, on slabs of burl" },
+  { src = "_originals/workshop/sale-knife-1-2.jpg", alt = "The knife in its sheath, the pale and dark wood handle showing" },
+  { src = "_originals/workshop/sale-knife-1-3.jpg", alt = "Close view of the Damascus pattern and the striped mokume guard" },
+  { src = "_originals/workshop/sale-knife-1-4.jpg", alt = "Back of the leather sheath with its metal belt clip" },
+  { src = "_originals/workshop/sale-knife-1-5.jpg", alt = "The knife seen edge-on, showing the tang between the handle scales" },
+]
++++
