@@ -15,7 +15,7 @@ top_image = { src = "_originals/workshop/sale-knives-group.jpg", alt = "Four of 
 [[extra.items]]
 name = "Damascus knife with rosewood burl handle"
 price = "$300"
-details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Rosewood burl handle with a lanyard hole", "Hand-stitched leather sheath with a metal belt clip", "New, never used: the weathered look is Larry's style"]
+details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Rosewood burl handle with a lanyard hole", "Hand-stitched leather sheath with a metal belt clip"]
 images = [
   { src = "_originals/workshop/sale-knife-1-1.jpg", alt = "Damascus knife beside its brown leather sheath, on slabs of burl" },
   { src = "_originals/workshop/sale-knife-1-2.jpg", alt = "The knife in its sheath, its rosewood burl handle showing" },
