@@ -27,8 +27,14 @@
     {%- if lead %}{% set rest = count - 1 %}{% else %}{% set rest = count %}{% endif -%}
     <div class="sale-photos">
       {% for i in item.images %}
-      {%- set img = resize_image(path=i.src, width=1000, op="fit_width", format="jpg", quality=80) -%}
-      {%- set big = resize_image(path=i.src, width=1800, op="fit_width", format="jpg", quality=82) -%}
+      {#- Sized to the slot: 1000 for the full-width lead (614px at most), 700 for
+          a paired photo (301px, so sharp at 2x). The large view is never wider than the original, so nothing is
+          enlarged. -#}
+      {%- set meta = get_image_metadata(path=i.src) -%}
+      {%- if loop.first and lead %}{% set w = 1000 %}{% else %}{% set w = 700 %}{% endif -%}
+      {%- if meta.width < 1600 %}{% set bw = meta.width %}{% else %}{% set bw = 1600 %}{% endif -%}
+      {%- set img = resize_image(path=i.src, width=w, op="fit_width", format="jpg", quality=78) -%}
+      {%- set big = resize_image(path=i.src, width=bw, op="fit_width", format="jpg", quality=80) -%}
       <a href="{{ big.url }}" class="gallery-link{% if loop.first and lead %} lead{% elif rest % 2 == 1 and rest > 1 and loop.index > count - 3 %} third{% endif %}" target="_blank" rel="noopener">
         <img src="{{ img.url }}" alt="{{ i.alt }}" width="{{ img.width }}" height="{{ img.height }}"{% if not loop.first %} loading="lazy"{% endif %} decoding="async" />
       </a>
