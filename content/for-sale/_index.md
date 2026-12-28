@@ -22,4 +22,16 @@ images = [
   { src = "_originals/workshop/sale-knife-1-4.jpg", alt = "Back of the leather sheath with its metal belt clip" },
   { src = "_originals/workshop/sale-knife-1-5.jpg", alt = "The knife seen edge-on, showing the tang between the handle scales" },
 ]
+
+[[extra.items]]
+name = "Damascus and nickel knife with leather sheath"
+price = "$300"
+details = ["Damascus blade in tool steel and nickel, made by Larry", "Rosewood burl handle with a lanyard hole", "Hand-stitched leather sheath with a belt loop"]
+images = [
+  { src = "_originals/workshop/sale-knife-2-1.jpg", alt = "Knife with a dark, mountain-like pattern along the blade, above its tan leather sheath" },
+  { src = "_originals/workshop/sale-knife-2-2.jpg", alt = "Close view of the blade, dark banded steel meeting a fine copper-toned pattern" },
+  { src = "_originals/workshop/sale-knife-2-3.jpg", alt = "The other side of the blade, close up" },
+  { src = "_originals/workshop/sale-knife-2-4.jpg", alt = "The knife and the front of its sheath, side by side" },
+  { src = "_originals/workshop/sale-knife-2-5.jpg", alt = "The knife beside the back of its sheath, showing the belt loop" },
+]
 +++
