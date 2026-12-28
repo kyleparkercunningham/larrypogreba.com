@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="wrap sale-top">
+    <div>
+    <p class="eyebrow">{{ section.extra.eyebrow }}</p>
+    <h1>{{ section.title }}</h1>
+    <p class="page-intro">{{ section.description }}</p>
+    </div>
+    {% if section.extra.top_image %}
+    {%- set top = resize_image(path=section.extra.top_image.src, width=900, op="fit_width", format="jpg", quality=80) -%}
+    <img src="{{ top.url }}" alt="{{ section.extra.top_image.alt }}" width="{{ top.width }}" height="{{ top.height }}" decoding="async" />
+    {% endif %}
+  </div>
+</section>
+
+<div class="wrap sale-list">
+  {% for item in section.extra.items | default(value=[]) %}
+  {%- set sold = item.sold | default(value=false) -%}
+  <article class="sale-item">
+    {#- A landscape first photo runs full width. The rest go in pairs; when that
+        would leave one over, the last three share a row. -#}
+    {%- set first = get_image_metadata(path=item.images.0.src) -%}
+    {%- set lead = first.width > first.height -%}
+    {%- set count = item.images | length -%}
+    {%- if lead %}{% set rest = count - 1 %}{% else %}{% set rest = count %}{% endif -%}
+    <div class="sale-photos">
+      {% for i in item.images %}
+      {%- set img = resize_image(path=i.src, width=1000, op="fit_width", format="jpg", quality=80) -%}
+      {%- set big = resize_image(path=i.src, width=1800, op="fit_width", format="jpg", quality=82) -%}
+      <a href="{{ big.url }}" class="gallery-link{% if loop.first and lead %} lead{% elif rest % 2 == 1 and rest > 1 and loop.index > count - 3 %} third{% endif %}" target="_blank" rel="noopener">
+        <img src="{{ img.url }}" alt="{{ i.alt }}" width="{{ img.width }}" height="{{ img.height }}"{% if not loop.first %} loading="lazy"{% endif %} decoding="async" />
+      </a>
+      {% endfor %}
+    </div>
+    <div class="sale-info">
+      <h2>{{ item.name }}</h2>
+      <p class="sale-price">{% if sold %}Sold{% else %}{{ item.price | default(value="Call for price") }}{% endif %}</p>
+      <ul>{% for d in item.details %}<li>{{ d }}</li>{% endfor %}</ul>
+      {% if not sold %}
+      <div class="cta-row">
+        <a class="button" href="tel:4062856556">Call Larry: 406.285.6556</a>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+  {% else %}
+  <p>Nothing is listed right now. <a href="{{ get_url(path='/contact/', trailing_slash=true) | safe }}">Get in touch</a> to find out what's on hand.</p>
+  {% endfor %}
+</div>
+{% endblock content %}

@@ -39,6 +39,98 @@ src = "_originals/archive/2022_04_IMG_3005-copy.jpg"
 alt = "Pogreba guitar"
 
 [[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4861.jpg"
+alt = "Pickup, wooden bridge and brass control plate on an electric guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160639.jpg"
+alt = "Acoustic guitar with a pale top and a slanted bridge"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160638.jpg"
+alt = "Soundhole of an acoustic guitar with a burl rosette"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160636.jpg"
+alt = "Slanted wooden bridge on an acoustic guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4774.jpg"
+alt = "Carved top and back for a hollow body guitar, outdoors on a rail"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4750.jpg"
+alt = "Gold resonator held up against the sky, seen from the tailpiece"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160648.jpg"
+alt = "View down the fingerboard of an acoustic guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4845.jpg"
+alt = "Backs of two electric guitars, one pale with a dark center stripe"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160615.jpg"
+alt = "Upper pickup and cutaway of a blue electric guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4862.jpg"
+alt = "Two electric guitars side by side in the grass"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4860.jpg"
+alt = "Bridge plate and three knobs on a figured electric guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160645.jpg"
+alt = "Burl heel cap and inlay on the side of an acoustic guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160621.jpg"
+alt = "Reused organ knobs labeled Great, Swell and Pedal on an electric guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4844.jpg"
+alt = "Two electric guitars leaning against an old hay rake in the grass"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4856.jpg"
+alt = "Two figured-wood headstocks, close up"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4764.jpg"
+alt = "Blue electric guitar hanging in the shop"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160613.jpg"
+alt = "Pickups on a blue electric guitar with flame-shaped highlights"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160643.jpg"
+alt = "Red-brown fingerboard meeting an acoustic guitar's soundhole"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160620.jpg"
+alt = "Gold bridge and crystal-like knobs on a blue electric guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160623.jpg"
+alt = "Bartolini pickup and wooden bridge on a burl-topped guitar"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160631.jpg"
+alt = "Dark wooden guitar side with a live-edge inlay strip"
+
+[[extra.images]]
+src = "_originals/workshop/2015-07-10-dscf4850.jpg"
+alt = "Backs of two headstocks with their tuning machines"
+
+[[extra.images]]
+src = "_originals/workshop/2014-03-16-p3160611.jpg"
+alt = "Amber electric guitar with an International Electric Company badge"
+
+[[extra.images]]
 src = "_originals/tumblr/d2f7487f7d30b5bc0e2f691275804096_tumblr_pfev9owAhf1s3dp3xo4_1280.jpg"
 alt = "Pogreba guitar"
 
