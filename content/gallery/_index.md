@@ -23,27 +23,7 @@ src = "_originals/tumblr/0f8ed30461d680731f4b85b414bb07e0_tumblr_inline_n35q3rhQ
 alt = "Pogreba instrument"
 
 [[extra.images]]
-src = "_originals/tumblr/108b9171b8866e4f998c0d2ff64df494_tumblr_msikqk9Ddr1s3dp3xo1_r1_100.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
 src = "_originals/tumblr/108b9171b8866e4f998c0d2ff64df494_tumblr_msikqk9Ddr1s3dp3xo1_r1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/108b9171b8866e4f998c0d2ff64df494_tumblr_msikqk9Ddr1s3dp3xo1_r1_250.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/108b9171b8866e4f998c0d2ff64df494_tumblr_msikqk9Ddr1s3dp3xo1_r1_400.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/108b9171b8866e4f998c0d2ff64df494_tumblr_msikqk9Ddr1s3dp3xo1_r1_500.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/108b9171b8866e4f998c0d2ff64df494_tumblr_msikqk9Ddr1s3dp3xo1_r1_75sq.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
@@ -51,35 +31,11 @@ src = "_originals/tumblr/10a1a3ec5c62376c609d8cf8a08b4149_tumblr_o6o3d5F3TA1s3dp
 alt = "Pogreba instrument"
 
 [[extra.images]]
-src = "_originals/tumblr/10a1a3ec5c62376c609d8cf8a08b4149_tumblr_o6o3xq63qj1s3dp3xo1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
 src = "_originals/tumblr/11d2ed0de83dc5b064301680c43c84d5_tumblr_msikta0KDK1s3dp3xo1_1280.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
-src = "_originals/tumblr/1aff6f72a0cc16867fb21c86be923707_tumblr_mgzmge37I71s3dp3xo1_r1_100.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
 src = "_originals/tumblr/1aff6f72a0cc16867fb21c86be923707_tumblr_mgzmge37I71s3dp3xo1_r1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/1aff6f72a0cc16867fb21c86be923707_tumblr_mgzmge37I71s3dp3xo1_r1_250.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/1aff6f72a0cc16867fb21c86be923707_tumblr_mgzmge37I71s3dp3xo1_r1_400.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/1aff6f72a0cc16867fb21c86be923707_tumblr_mgzmge37I71s3dp3xo1_r1_500.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/1aff6f72a0cc16867fb21c86be923707_tumblr_mgzmge37I71s3dp3xo1_r1_75sq.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
@@ -88,10 +44,6 @@ alt = "Pogreba instrument"
 
 [[extra.images]]
 src = "_originals/tumblr/1c26766dc1f84459855c181426ad0bbb_tumblr_mk126zaddb1s3dp3xo1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/2280d748ac0756dc3a6f2315801821d7_tumblr_inline_p8irh1KJTV1renpio_540.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
@@ -108,10 +60,6 @@ alt = "Pogreba instrument"
 
 [[extra.images]]
 src = "_originals/tumblr/2de4dcf9d78b49c2218f4deeb385032d_tumblr_pd2ad20GeE1s3dp3xo3_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/2de4dcf9d78b49c2218f4deeb385032d_tumblr_pfev9owAhf1s3dp3xo2_1280.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
@@ -156,10 +104,6 @@ alt = "Pogreba instrument"
 
 [[extra.images]]
 src = "_originals/tumblr/53181ab57a792a1cdd7c33e865795905_tumblr_oaczs8OKiS1s3dp3xo1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/53181ab57a792a1cdd7c33e865795905_tumblr_oaczwkdu1q1s3dp3xo1_1280.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
@@ -251,10 +195,6 @@ src = "_originals/tumblr/818384b3138d8bc8c0a859ea703c20f8_tumblr_o6o3d5F3TA1s3dp
 alt = "Pogreba instrument"
 
 [[extra.images]]
-src = "_originals/tumblr/818384b3138d8bc8c0a859ea703c20f8_tumblr_o6o40dXeNx1s3dp3xo1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
 src = "_originals/tumblr/81ed8d46cfa45a893221e476d9f527af_tumblr_o6o3d5F3TA1s3dp3xo4_1280.jpg"
 alt = "Pogreba instrument"
 
@@ -291,19 +231,11 @@ src = "_originals/tumblr/96c5d3f312e5cd9949c24a0639031e31_tumblr_pd2ad20GeE1s3dp
 alt = "Pogreba instrument"
 
 [[extra.images]]
-src = "_originals/tumblr/96c5d3f312e5cd9949c24a0639031e31_tumblr_pfev9owAhf1s3dp3xo1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
 src = "_originals/tumblr/99aee1c993a751e9f7cbbe589b759976_tumblr_o2mcoxNaze1s3dp3xo1_1280.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
 src = "_originals/tumblr/9ab7fcffff9d433618b467b54b32126f_tumblr_o6o3d5F3TA1s3dp3xo7_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/9ab7fcffff9d433618b467b54b32126f_tumblr_o6o42kJ4IP1s3dp3xo1_1280.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
@@ -324,10 +256,6 @@ alt = "Pogreba instrument"
 
 [[extra.images]]
 src = "_originals/tumblr/a917e7ea89522d31f56fd70a00b1071c_tumblr_oabkdhyjGQ1s3dp3xo2_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/acc79f8ad0c24df3747e828386e31ccd_tumblr_inline_p8irh2wkTP1renpio_540.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
@@ -391,18 +319,6 @@ src = "_originals/tumblr/df9d94a04a9db661b2cf6bf04e4c8af5_tumblr_o0svlbJbbg1s3dp
 alt = "Pogreba instrument"
 
 [[extra.images]]
-src = "_originals/tumblr/df9d94a04a9db661b2cf6bf04e4c8af5_tumblr_o0svltNBVe1s3dp3xo2_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/df9d94a04a9db661b2cf6bf04e4c8af5_tumblr_o0svm9Fepy1s3dp3xo1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/e2660dfbda6d56d3327a60946ce802a7_tumblr_inline_p8irh1AUqt1renpio_540.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
 src = "_originals/tumblr/e55cd8f57880ae6d5148c853bc255525_tumblr_pd2ad20GeE1s3dp3xo4_1280.jpg"
 alt = "Pogreba instrument"
 
@@ -420,14 +336,6 @@ alt = "Pogreba instrument"
 
 [[extra.images]]
 src = "_originals/tumblr/fb3b031c367a7c2ac2c683214cd3319c_tumblr_o0svlbJbbg1s3dp3xo2_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/fb3b031c367a7c2ac2c683214cd3319c_tumblr_o0svltNBVe1s3dp3xo1_1280.jpg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/tumblr/fb3b031c367a7c2ac2c683214cd3319c_tumblr_o0svm9Fepy1s3dp3xo2_1280.jpg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
@@ -468,10 +376,6 @@ alt = "Pogreba instrument"
 
 [[extra.images]]
 src = "_originals/gallery/DSCF5391.jpeg"
-alt = "Pogreba instrument"
-
-[[extra.images]]
-src = "_originals/gallery/IMG_1263.jpeg"
 alt = "Pogreba instrument"
 
 [[extra.images]]
