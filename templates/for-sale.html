@@ -9,7 +9,7 @@
     <p class="page-intro">{{ section.description }}</p>
     </div>
     {% if section.extra.top_image %}
-    {%- set top = resize_image(path=section.extra.top_image.src, width=900, op="fit_width", format="jpg", quality=80) -%}
+    {%- set top = resize_image(path=section.extra.top_image.src, width=1000, height=1000, op="fit", format="jpg", quality=80) -%}
     <img src="{{ top.url }}" alt="{{ section.extra.top_image.alt }}" width="{{ top.width }}" height="{{ top.height }}" decoding="async" />
     {% endif %}
   </div>
@@ -27,14 +27,11 @@
     {%- if lead %}{% set rest = count - 1 %}{% else %}{% set rest = count %}{% endif -%}
     <div class="sale-photos">
       {% for i in item.images %}
-      {#- Sized to the slot: 1000 for the full-width lead (614px at most), 700 for
-          a paired photo (301px, so sharp at 2x). The large view is never wider than the original, so nothing is
-          enlarged. -#}
-      {%- set meta = get_image_metadata(path=i.src) -%}
-      {%- if loop.first and lead %}{% set w = 1000 %}{% else %}{% set w = 700 %}{% endif -%}
-      {%- if meta.width < 1600 %}{% set bw = meta.width %}{% else %}{% set bw = 1600 %}{% endif -%}
-      {%- set img = resize_image(path=i.src, width=w, op="fit_width", format="jpg", quality=78) -%}
-      {%- set big = resize_image(path=i.src, width=bw, op="fit_width", format="jpg", quality=80) -%}
+      {#- Nothing on this page is over 1000px on its long side (Kyle, 2026-12-28).
+          700 covers a paired photo, 301px wide at most, at 2x. Op "fit" keeps the
+          shape and never enlarges. -#}
+      {%- set big = resize_image(path=i.src, width=1000, height=1000, op="fit", format="jpg", quality=80) -%}
+      {%- if loop.first and lead %}{% set img = big %}{% else %}{% set img = resize_image(path=i.src, width=700, op="fit_width", format="jpg", quality=78) %}{% endif -%}
       <a href="{{ big.url }}" class="gallery-link{% if loop.first and lead %} lead{% elif rest % 2 == 1 and rest > 1 and loop.index > count - 3 %} third{% endif %}" target="_blank" rel="noopener">
         <img src="{{ img.url }}" alt="{{ i.alt }}" width="{{ img.width }}" height="{{ img.height }}"{% if not loop.first %} loading="lazy"{% endif %} decoding="async" />
       </a>

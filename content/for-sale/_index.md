@@ -64,4 +64,14 @@ images = [
   { src = "_originals/workshop/sale-knife-4-6.jpg", alt = "The guard and spine from above, with dark marks on the blade near the guard" },
   { src = "_originals/workshop/sale-knife-4-7.jpg", alt = "The knife in its sheath, the mesquite handle showing" },
 ]
+
+[[extra.items]]
+name = "Fork and knife set with sycamore handles"
+details = ["Damascus knife, steel made by Larry", "Mokume fork, also made by Larry", "Sycamore handles", "The two fit together, each handle covering the other's blade or tines"]
+images = [
+  { src = "_originals/workshop/sale-set-1-1.jpg", alt = "Three-tined mokume fork above a Damascus knife, both with round, speckled sycamore handles" },
+  { src = "_originals/workshop/sale-set-1-2.jpg", alt = "The other side of the fork and knife, with a round brass fitting in the fork's handle" },
+  { src = "_originals/workshop/sale-set-1-3.jpg", alt = "The fork and knife sliding together, end to end" },
+  { src = "_originals/workshop/sale-set-1-4.jpg", alt = "The set closed into one smooth length of sycamore" },
+]
 +++
