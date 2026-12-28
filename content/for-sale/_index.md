@@ -5,6 +5,7 @@ template = "for-sale.html"
 
 [extra]
 eyebrow = "Available now"
+top_image = { src = "_originals/workshop/sale-knives-group.jpg", alt = "Four of Larry's knives side by side in their leather sheaths" }
 
 # The sheath knives are all $300 (Kyle, 2026-12-28).
 # One [[extra.items]] block per thing for sale; a landscape first image is shown large.
@@ -12,7 +13,7 @@ eyebrow = "Available now"
 #   sold    optional, true: keeps the listing, marks it sold, hides the call button
 
 [[extra.items]]
-name = "Damascus knife with leather sheath"
+name = "Damascus knife with rosewood burl handle"
 price = "$300"
 details = ["Damascus blade, steel made by Larry", "Mokume guard, also made by Larry", "Rosewood burl handle with a lanyard hole", "Hand-stitched leather sheath with a metal belt clip", "New, never used: the weathered look is Larry's style"]
 images = [
@@ -33,6 +34,7 @@ images = [
   { src = "_originals/workshop/sale-knife-2-3.jpg", alt = "The other side of the blade, close up" },
   { src = "_originals/workshop/sale-knife-2-4.jpg", alt = "The knife and the front of its sheath, side by side" },
   { src = "_originals/workshop/sale-knife-2-5.jpg", alt = "The knife beside the back of its sheath, showing the belt loop" },
+  { src = "_originals/workshop/sale-knife-2-6.jpg", alt = "The knife in its sheath, the rosewood burl handle showing" },
 ]
 
 [[extra.items]]
@@ -46,6 +48,7 @@ images = [
   { src = "_originals/workshop/sale-knife-3-4.jpg", alt = "The other side of the blade, with the mokume guard" },
   { src = "_originals/workshop/sale-knife-3-5.jpg", alt = "Close view of the wood-grain pattern in the mokume guard" },
   { src = "_originals/workshop/sale-knife-3-6.jpg", alt = "The ironwood handle, showing its pins, lanyard hole and tang" },
+  { src = "_originals/workshop/sale-knife-3-7.jpg", alt = "The knife in its rough-out sheath, the ironwood handle showing" },
 ]
 
 [[extra.items]]
@@ -59,5 +62,6 @@ images = [
   { src = "_originals/workshop/sale-knife-4-4.jpg", alt = "The other side of the blade, with the mokume guard" },
   { src = "_originals/workshop/sale-knife-4-5.jpg", alt = "Close view of the feather-like pattern in the mokume guard" },
   { src = "_originals/workshop/sale-knife-4-6.jpg", alt = "The guard and spine from above, with dark marks on the blade near the guard" },
+  { src = "_originals/workshop/sale-knife-4-7.jpg", alt = "The knife in its sheath, the mesquite handle showing" },
 ]
 +++
