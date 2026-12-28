@@ -3,6 +3,13 @@
 
 {% block content %}
 {% set x = section.extra %}
+{#- What is unsold on the For Sale page, so the front page keeps itself current. -#}
+{% set sale = get_section(path="for-sale/_index.md") %}
+{% set_global on_hand = [] %}
+{% for item in sale.extra.items | default(value=[]) %}
+  {% if not item.sold | default(value=false) %}{% set_global on_hand = on_hand | concat(with=item) %}{% endif %}
+{% endfor %}
+{% set sale_url = get_url(path='/for-sale/', trailing_slash=true) %}
 
 <section class="hero">
   <div class="hero-media">
@@ -14,12 +21,32 @@
       <h1>{{ config.title }}</h1>
       <p class="lead">{{ x.lead }}</p>
       <div class="cta-row">
-        <a class="button" href="{{ get_url(path='/guitars/', trailing_slash=true) | safe }}">See the guitars</a>
+        {% if on_hand %}<a class="button" href="{{ sale_url | safe }}">See what's for sale</a>{% endif %}
+        <a class="button{% if on_hand %} ghost{% endif %}" href="{{ get_url(path='/guitars/', trailing_slash=true) | safe }}">See the guitars</a>
         <a class="button ghost" href="tel:4062856556">Call 406.285.6556</a>
       </div>
     </div>
   </div>
 </section>
+
+{% if on_hand %}
+{# A div, not a section: .band shades every second section. #}
+<div class="home-sale wrap">
+  <div class="home-sale-head">
+    <h2>For sale now</h2>
+    <a class="feature-cta" href="{{ sale_url | safe }}">See everything for sale &rarr;</a>
+  </div>
+  <div class="home-sale-grid">
+    {% for item in on_hand | slice(end=5) %}
+    <a class="home-sale-item" href="{{ sale_url | safe }}">
+      {{ m::thumb(path=item.images.0.src, alt=item.images.0.alt, w=700) }}
+      <span class="home-sale-name">{{ item.name }}</span>
+      <span class="home-sale-price">{{ item.price | default(value="Call for price") }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
 
 <section class="band">
   <div class="wrap intro">

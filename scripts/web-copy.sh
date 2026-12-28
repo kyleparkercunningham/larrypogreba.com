@@ -1,7 +1,7 @@
 #!/bin/sh
 # Make a web copy of one photograph for the site.
 #   scripts/web-copy.sh <source photo> <name>   ->  _originals/workshop/<name>.jpg
-# 1800 px wide because gallery.html's large view asks for that width; turned
+# 1800 px wide, a master the templates size down (1000 at most is served); turned
 # upright; all metadata (location included) removed, since this repo is public.
 # Then add an [[extra.images]] entry with src and alt to a page in content/.
 set -eu

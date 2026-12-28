@@ -20,8 +20,10 @@
 <section class="gallery wrap">
   {% for item in ctx.extra.images %}
   <figure class="gallery-item">
-    {%- set img = resize_image(path=item.src, width=900, op="fit_width", format="jpg", quality=78) -%}
-    {%- set big = resize_image(path=item.src, width=1800, op="fit_width", format="jpg", quality=82) -%}
+    {#- 700 covers a column, about 345px on a desktop, at 2x; both views stay within
+        1000px on the long side, as on For Sale. Op "fit" never enlarges. -#}
+    {%- set img = resize_image(path=item.src, width=700, height=1000, op="fit", format="jpg", quality=78) -%}
+    {%- set big = resize_image(path=item.src, width=1000, height=1000, op="fit", format="jpg", quality=80) -%}
     <a href="{{ big.url }}" class="gallery-link" target="_blank" rel="noopener">
       <img src="{{ img.url }}" alt="{{ item.alt | default(value='Pogreba instrument') }}"
            width="{{ img.width }}" height="{{ img.height }}" loading="lazy" decoding="async" />
